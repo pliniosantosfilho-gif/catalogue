@@ -8,6 +8,8 @@ This page shows the books by their cover wraps (back, spine and front), with the
 
 ## Contents
 
+- [O catálogo em português](CATALOGO_PT.md)
+- [All the titles at a glance](#all-the-titles-at-a-glance)
 - [Testamentum Domini](#testamentum-domini)
 - [The Classics · Radix Polyglot](#the-classics--radix-polyglot)
 - [Coleção Candi Press](#coleção-candi-press)
@@ -15,6 +17,46 @@ This page shows the books by their cover wraps (back, spine and front), with the
 - [Courses](#courses)
 - [News](NEWS.md)
 - [Website](#website)
+
+## All the titles at a glance
+
+24 works, 48 editions. Each title opens its place on this page.
+
+Testamentum Domini
+
+- [The Resurrection](#the-resurrection): English; A Ressurreição in Portuguese
+- [The Forty Days](#the-forty-days): English; Os Quarenta Dias in Portuguese; Los cuarenta días in Spanish; 四十日 in Japanese
+- [The Word · Vol. I](#the-word--vol-i): The Word in English; O Verbo in Portuguese
+- [The Train · Vol. II](#the-train--vol-ii): The Train in English; O Trem in Portuguese
+- [The Apparatus · Part A](#the-apparatus--part-a): English; O Aparato · Parte A in Portuguese
+- [The Apparatus · Part B](#the-apparatus--part-b): English; O Aparato · Parte B in Portuguese
+- [The Apparatus · Part C](#the-apparatus--part-c): English; O Aparato · Parte C in Portuguese
+- [Claude and I · Vol. III](#claude-and-i--vol-iii): Claude and I in English; Claude e Eu in Portuguese
+- [Mother of the Living One](#mother-of-the-living-one): English; Mãe do Vivente in Portuguese
+- [The Holy Family](#the-holy-family): English; A Sagrada Família in Portuguese
+- [The Godsons: A Mystery Play](#the-godsons-a-mystery-play): The Godsons in English; Os Afilhados in Portuguese
+
+The Classics · Radix Polyglot
+
+- [The Interior Castle](#the-interior-castle): English; Castelo Interior in Portuguese
+- [The Odyssey · Vol. I](#the-odyssey--vol-i): English; A Odisseia · Vol. I in Portuguese
+- [The Odyssey · Vol. II](#the-odyssey--vol-ii): English; A Odisseia · Vol. II in Portuguese
+- [The Odyssey · Pocket Reading Edition](#the-odyssey--pocket-reading-edition): The Odyssey · Pocket in English; A Odisseia · Bolso in Portuguese
+- [The Iliad · Vol. I](#the-iliad--vol-i): English; A Ilíada · Vol. I in Portuguese
+- [The Iliad · Vol. II](#the-iliad--vol-ii): English; A Ilíada · Vol. II in Portuguese
+- [The Iliad · Pocket Reading Edition](#the-iliad--pocket-reading-edition): The Iliad · Pocket in English; A Ilíada · Bolso in Portuguese
+- [The Aeneid · Vol. I](#the-aeneid--vol-i): English; A Eneida · Vol. I in Portuguese
+- [The Aeneid · Vol. II](#the-aeneid--vol-ii): English; A Eneida · Vol. II in Portuguese
+- [The Aeneid · Pocket Reading Edition](#the-aeneid--pocket-reading-edition): The Aeneid · Pocket in English; A Eneida · Bolso in Portuguese
+
+Coleção Candi Press
+
+- [Historinhas sem Verbos](#historinhas-sem-verbos): Portuguese
+- [Amnésias](#amnésias): Portuguese; Amnesias: The Book of Forgetting in English
+
+Education
+
+- [Criança Estuda o Mundo Inteiro](#criança-estuda-o-mundo-inteiro): Portuguese
 
 ## Testamentum Domini
 
@@ -46,7 +88,7 @@ English edition, *The Forty Days*: [Amazon](https://www.amazon.com/dp/B0GV4M35F5
 
 <img src="images/wraps/forty-days-pt.jpg" width="760" alt="Cover wrap of Os Quarenta Dias, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Os Quarenta Dias*: [Uiclap](https://loja.uiclap.com/titulo/ua188286/)
+Portuguese edition, *Os Quarenta Dias*: [Amazon](https://www.amazon.com/dp/B0GVJJBQ36) · [Uiclap](https://loja.uiclap.com/titulo/ua188286/)
 
 <img src="images/wraps/forty-days-es.jpg" width="760" alt="Cover wrap of Los cuarenta días, Spanish edition: back cover, spine and front cover">
 
@@ -68,7 +110,7 @@ English edition, *The Word*: [Amazon](https://www.amazon.com/dp/B0GWJKHWR3) · [
 
 <img src="images/wraps/the-word-pt.jpg" width="760" alt="Cover wrap of O Verbo, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *O Verbo*: [Uiclap](https://loja.uiclap.com/titulo/ua191794/)
+Portuguese edition, *O Verbo*: [Amazon](https://www.amazon.com/dp/B0H725VZQQ) · [Uiclap](https://loja.uiclap.com/titulo/ua191794/)
 
 ### The Train · Vol. II
 
@@ -82,7 +124,7 @@ English edition, *The Train*: [Amazon](https://www.amazon.com/dp/B0H3NQCPSR) · 
 
 <img src="images/wraps/the-train-pt.jpg" width="760" alt="Cover wrap of O Trem, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *O Trem*: [Uiclap](https://loja.uiclap.com/titulo/ua191800/)
+Portuguese edition, *O Trem*: [Amazon](https://www.amazon.com/dp/B0H7THBYDH) · [Uiclap](https://loja.uiclap.com/titulo/ua191800/)
 
 ### The Apparatus · Part A
 
@@ -96,7 +138,7 @@ English edition, *The Apparatus · Part A*: [Amazon](https://www.amazon.com/dp/B
 
 <img src="images/wraps/apparatus-a-pt.jpg" width="760" alt="Cover wrap of O Aparato · Parte A, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *O Aparato · Parte A*: [Uiclap](https://loja.uiclap.com/titulo/ua191917/)
+Portuguese edition, *O Aparato · Parte A*: [Amazon](https://www.amazon.com/dp/B0H7NKQJKM) · [Uiclap](https://loja.uiclap.com/titulo/ua191917/)
 
 ### The Apparatus · Part B
 
@@ -110,7 +152,7 @@ English edition, *The Apparatus · Part B*: [Amazon](https://www.amazon.com/dp/B
 
 <img src="images/wraps/apparatus-b-pt.jpg" width="760" alt="Cover wrap of O Aparato · Parte B, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *O Aparato · Parte B*: [Uiclap](https://loja.uiclap.com/titulo/ua191921/)
+Portuguese edition, *O Aparato · Parte B*: [Amazon](https://www.amazon.com/dp/B0H7N8MZHM) · [Uiclap](https://loja.uiclap.com/titulo/ua191921/)
 
 ### The Apparatus · Part C
 
@@ -124,7 +166,7 @@ English edition, *The Apparatus · Part C*: [Amazon](https://www.amazon.com/dp/B
 
 <img src="images/wraps/apparatus-c-pt.jpg" width="760" alt="Cover wrap of O Aparato · Parte C, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *O Aparato · Parte C*: [Uiclap](https://loja.uiclap.com/titulo/ua191936/)
+Portuguese edition, *O Aparato · Parte C*: [Amazon](https://www.amazon.com/dp/B0H7NKR8L2) · [Uiclap](https://loja.uiclap.com/titulo/ua191936/)
 
 ### Claude and I · Vol. III
 
@@ -138,7 +180,7 @@ English edition, *Claude and I*: [Amazon](https://www.amazon.com/dp/B0H498BBS8) 
 
 <img src="images/wraps/claude-and-i-pt.jpg" width="760" alt="Cover wrap of Claude e Eu, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Claude e Eu*: [Uiclap](https://loja.uiclap.com/titulo/ua191809/)
+Portuguese edition, *Claude e Eu*: [Amazon](https://www.amazon.com/dp/B0H6SWZXDZ) · [Uiclap](https://loja.uiclap.com/titulo/ua191809/)
 
 ### Mother of the Living One
 
@@ -152,7 +194,7 @@ English edition, *Mother of the Living One*: [Amazon](https://www.amazon.com/dp/
 
 <img src="images/wraps/mother-of-the-living-one-pt.jpg" width="760" alt="Cover wrap of Mãe do Vivente, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Mãe do Vivente*: [Uiclap](https://loja.uiclap.com/titulo/ua191776/)
+Portuguese edition, *Mãe do Vivente*: [Amazon](https://www.amazon.com/dp/B0H77YT52V) · [Uiclap](https://loja.uiclap.com/titulo/ua191776/)
 
 ### The Holy Family
 
@@ -166,7 +208,7 @@ English edition, *The Holy Family*: [Amazon](https://www.amazon.com/dp/B0HC427WP
 
 <img src="images/wraps/holy-family-pt.jpg" width="760" alt="Cover wrap of A Sagrada Família, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Sagrada Família*: [Uiclap](https://loja.uiclap.com/titulo/ua196525/)
+Portuguese edition, *A Sagrada Família*: [Amazon](https://www.amazon.com/dp/B0HGBHYNMD) · [Uiclap](https://loja.uiclap.com/titulo/ua196525/)
 
 ### The Godsons: A Mystery Play
 
@@ -180,7 +222,7 @@ English edition, *The Godsons*: [Amazon](https://www.amazon.com/dp/B0H6KBN1HZ) �
 
 <img src="images/wraps/godsons-pt.jpg" width="760" alt="Cover wrap of Os Afilhados, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Os Afilhados*: [Uiclap](https://loja.uiclap.com/titulo/ua191787/)
+Portuguese edition, *Os Afilhados*: [Amazon](https://www.amazon.com/dp/B0H6NKYZDL) · [Uiclap](https://loja.uiclap.com/titulo/ua191787/)
 
 ## The Classics · Radix Polyglot
 
@@ -212,7 +254,7 @@ English edition, *The Odyssey · Vol. I*: [Amazon](https://www.amazon.com/dp/B0H
 
 <img src="images/wraps/odyssey-vol-1-pt.jpg" width="760" alt="Cover wrap of A Odisseia · Vol. I, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Odisseia · Vol. I*: [Uiclap](https://loja.uiclap.com/titulo/ua199126/)
+Portuguese edition, *A Odisseia · Vol. I*: [Amazon](https://www.amazon.com/dp/B0HHJDYT7C) · [Uiclap](https://loja.uiclap.com/titulo/ua199126/)
 
 ### The Odyssey · Vol. II
 
@@ -226,7 +268,7 @@ English edition, *The Odyssey · Vol. II*: [Amazon](https://www.amazon.com/dp/B0
 
 <img src="images/wraps/odyssey-vol-2-pt.jpg" width="760" alt="Cover wrap of A Odisseia · Vol. II, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Odisseia · Vol. II*: [Uiclap](https://loja.uiclap.com/titulo/ua199133/)
+Portuguese edition, *A Odisseia · Vol. II*: [Amazon](https://www.amazon.com/dp/B0HHJM1J8T) · [Uiclap](https://loja.uiclap.com/titulo/ua199133/)
 
 ### The Odyssey · Pocket Reading Edition
 
@@ -240,7 +282,7 @@ English edition, *The Odyssey · Pocket*: [Amazon](https://www.amazon.com/dp/B0H
 
 <img src="images/wraps/odyssey-pocket-pt.jpg" width="760" alt="Cover wrap of A Odisseia · Bolso, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Odisseia · Bolso*: [Uiclap](https://loja.uiclap.com/titulo/ua199386/)
+Portuguese edition, *A Odisseia · Bolso*: [Amazon](https://www.amazon.com/dp/B0HHNFDC5W) · [Uiclap](https://loja.uiclap.com/titulo/ua199386/)
 
 ### The Iliad · Vol. I
 
@@ -254,7 +296,7 @@ English edition, *The Iliad · Vol. I*: [Amazon](https://www.amazon.com/dp/B0HND
 
 <img src="images/wraps/iliad-vol-1-pt.jpg" width="760" alt="Cover wrap of A Ilíada · Vol. I, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Ilíada · Vol. I*: [Uiclap](https://loja.uiclap.com/titulo/ua213785/)
+Portuguese edition, *A Ilíada · Vol. I*: [Amazon](https://www.amazon.com/dp/B0HNFFTYBF) · [Uiclap](https://loja.uiclap.com/titulo/ua213785/)
 
 ### The Iliad · Vol. II
 
@@ -268,7 +310,7 @@ English edition, *The Iliad · Vol. II*: [Amazon](https://www.amazon.com/dp/B0HN
 
 <img src="images/wraps/iliad-vol-2-pt.jpg" width="760" alt="Cover wrap of A Ilíada · Vol. II, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Ilíada · Vol. II*: [Uiclap](https://loja.uiclap.com/titulo/ua213788/)
+Portuguese edition, *A Ilíada · Vol. II*: [Amazon](https://www.amazon.com/dp/B0HQZNPY65) · [Uiclap](https://loja.uiclap.com/titulo/ua213788/)
 
 ### The Iliad · Pocket Reading Edition
 
@@ -282,7 +324,7 @@ English edition, *The Iliad · Pocket*: [Amazon](https://www.amazon.com/dp/B0HNF
 
 <img src="images/wraps/iliad-pocket-pt.jpg" width="760" alt="Cover wrap of A Ilíada · Bolso, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Ilíada · Bolso*: [Uiclap](https://loja.uiclap.com/titulo/ua218558/)
+Portuguese edition, *A Ilíada · Bolso*: [Amazon](https://www.amazon.com/dp/B0HPZBGLYF) · [Uiclap](https://loja.uiclap.com/titulo/ua218558/)
 
 ### The Aeneid · Vol. I
 
@@ -296,7 +338,7 @@ English edition, *The Aeneid · Vol. I*: [Amazon](https://www.amazon.com/dp/B0HP
 
 <img src="images/wraps/aeneid-vol-1-pt.jpg" width="760" alt="Cover wrap of A Eneida · Vol. I, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Eneida · Vol. I*: [Uiclap](https://loja.uiclap.com/titulo/ua221306/)
+Portuguese edition, *A Eneida · Vol. I*: [Amazon](https://www.amazon.com/dp/B0HR1QW86W) · [Uiclap](https://loja.uiclap.com/titulo/ua221306/)
 
 ### The Aeneid · Vol. II
 
@@ -310,7 +352,7 @@ English edition, *The Aeneid · Vol. II*: [Amazon](https://www.amazon.com/dp/B0H
 
 <img src="images/wraps/aeneid-vol-2-pt.jpg" width="760" alt="Cover wrap of A Eneida · Vol. II, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Eneida · Vol. II*: [Uiclap](https://loja.uiclap.com/titulo/ua221308/)
+Portuguese edition, *A Eneida · Vol. II*: [Amazon](https://www.amazon.com/dp/B0HSKNX3BV) · [Uiclap](https://loja.uiclap.com/titulo/ua221308/)
 
 ### The Aeneid · Pocket Reading Edition
 
@@ -324,7 +366,7 @@ English edition, *The Aeneid · Pocket*: [Amazon](https://www.amazon.com/dp/B0HR
 
 <img src="images/wraps/aeneid-pocket-pt.jpg" width="760" alt="Cover wrap of A Eneida · Bolso, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *A Eneida · Bolso*: [Uiclap](https://loja.uiclap.com/titulo/ua226716/)
+Portuguese edition, *A Eneida · Bolso*: [Amazon](https://www.amazon.com/dp/B0HSKQY45H) · [Uiclap](https://loja.uiclap.com/titulo/ua226716/)
 
 ## Coleção Candi Press
 
@@ -338,7 +380,7 @@ Portuguese short stories written entirely without verbs, the first Candi Press l
 
 <img src="images/wraps/historinhas-pt.jpg" width="760" alt="Cover wrap of Historinhas sem Verbos, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Historinhas sem Verbos*: [Uiclap](https://loja.uiclap.com/titulo/ua191767/)
+Portuguese edition, *Historinhas sem Verbos*: [Amazon](https://www.amazon.com/dp/B0HCJFBS5Z) · [Uiclap](https://loja.uiclap.com/titulo/ua191767/)
 
 ### Amnésias
 
@@ -348,7 +390,7 @@ Zé da Flauta's crônicas on memory and forgetting, in the key of humour: fifty 
 
 <img src="images/wraps/amnesias-pt.jpg" width="760" alt="Cover wrap of Amnésias, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Amnésias*: [Uiclap](https://loja.uiclap.com/titulo/ua198113/)
+Portuguese edition, *Amnésias*: [Amazon](https://www.amazon.com/dp/B0HH4DNNV1) · [Uiclap](https://loja.uiclap.com/titulo/ua198113/)
 
 <img src="images/wraps/amnesias-en.jpg" width="760" alt="Cover wrap of Amnesias: The Book of Forgetting, English edition: back cover, spine and front cover">
 
@@ -366,7 +408,7 @@ A new foundation for Brazilian education: giving the child back the whole world,
 
 <img src="images/wraps/crianca-estuda-pt.jpg" width="760" alt="Cover wrap of Criança Estuda o Mundo Inteiro, Portuguese edition: back cover, spine and front cover">
 
-Portuguese edition, *Criança Estuda o Mundo Inteiro*: [Uiclap](https://loja.uiclap.com/titulo/ua195739/)
+Portuguese edition, *Criança Estuda o Mundo Inteiro*: [Amazon](https://www.amazon.com/dp/B0HG513WK4) · [Uiclap](https://loja.uiclap.com/titulo/ua195739/)
 
 ## Courses
 
