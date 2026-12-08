@@ -8,7 +8,7 @@ Cada livro aparece aqui com a capa inteira aberta (quarta capa, lombada e capa) 
 
 ## Todos os títulos
 
-24 obras, 48 edições. Cada título leva ao seu lugar nesta página.
+24 obras, 48 edições. Cada título leva ao seu lugar nesta página. Os pequenos filmes dos livros estão em [Filmes](#filmes).
 
 Testamentum Domini
 
@@ -397,6 +397,21 @@ Uma nova base para a educação brasileira: devolver à criança o mundo inteiro
 <img src="images/wraps/crianca-estuda-pt.jpg" width="760" alt="Capa aberta de Criança Estuda o Mundo Inteiro, edição em português: quarta capa, lombada e capa">
 
 Edição em português, *Criança Estuda o Mundo Inteiro*: [Uiclap](https://loja.uiclap.com/titulo/ua195739/)
+
+## Filmes
+
+Pequenos filmes dos livros, no YouTube. Cada imagem abre o seu filme.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/xfN1uoSMDVI"><img src="https://i.ytimg.com/vi/xfN1uoSMDVI/hqdefault.jpg" width="380" alt="Imagem de abertura do filme A Guerra de Troia em nove livros"></a><br><a href="https://youtu.be/xfN1uoSMDVI">A Guerra de Troia em nove livros</a><br>um minuto</td>
+<td align="center" width="50%"><a href="https://youtu.be/ZrhKYW-I360"><img src="https://i.ytimg.com/vi/ZrhKYW-I360/hqdefault.jpg" width="380" alt="Imagem de abertura do filme Seis Livros de Fé"></a><br><a href="https://youtu.be/ZrhKYW-I360">Seis Livros de Fé</a><br>um minuto</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/bSz5SEnFCUo"><img src="https://i.ytimg.com/vi/bSz5SEnFCUo/hqdefault.jpg" width="380" alt="Imagem de abertura do filme Coleção Candi Press"></a><br><a href="https://youtu.be/bSz5SEnFCUo">Coleção Candi Press</a><br>trinta segundos</td>
+<td align="center" width="50%"><a href="https://youtu.be/sbmgSsvEyJk"><img src="https://i.ytimg.com/vi/sbmgSsvEyJk/hqdefault.jpg" width="380" alt="Imagem de abertura do filme A Guerra de Troia, 2ª edição do filme"></a><br><a href="https://youtu.be/sbmgSsvEyJk">A Guerra de Troia, 2ª edição do filme</a><br>capas e páginas em tamanho cheio</td>
+</tr>
+</table>
 
 ## Cursos gratuitos
 

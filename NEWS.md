@@ -2,6 +2,9 @@
 
 Newest first. Dates are Recife time. The books and links are on the [catalogue page](README.md).
 
+## 8 December 2026
+Short films of the books are now on the catalogue page: the war at Troy in nine books, six books of faith, and the whole collection, [in English](README.md#films) and [in Portuguese](CATALOGO_PT.md#filmes).
+
 ## 6 December 2026
 The Forty Days in Japanese (四十日) and in Spanish (Los cuarenta días) are now also on Amazon as paperbacks.
 

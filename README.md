@@ -14,6 +14,7 @@ This page shows the books by their cover wraps (back, spine and front), with the
 - [The Classics · Radix Polyglot](#the-classics--radix-polyglot)
 - [Coleção Candi Press](#coleção-candi-press)
 - [Education](#education)
+- [Films](#films)
 - [Courses](#courses)
 - [News](NEWS.md)
 - [Website](#website)
@@ -409,6 +410,29 @@ A new foundation for Brazilian education: giving the child back the whole world,
 <img src="images/wraps/crianca-estuda-pt.jpg" width="760" alt="Cover wrap of Criança Estuda o Mundo Inteiro, Portuguese edition: back cover, spine and front cover">
 
 Portuguese edition, *Criança Estuda o Mundo Inteiro*: [Amazon](https://www.amazon.com/dp/B0HG513WK4) · [Uiclap](https://loja.uiclap.com/titulo/ua195739/)
+
+## Films
+
+Short films of the books, on YouTube. Each picture opens its film.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/lamB68JYhr8"><img src="https://i.ytimg.com/vi/lamB68JYhr8/hqdefault.jpg" width="380" alt="Opening picture of the film The War at Troy in Nine Books"></a><br><a href="https://youtu.be/lamB68JYhr8">The War at Troy in Nine Books</a><br>one minute</td>
+<td align="center" width="50%"><a href="https://youtu.be/ToZVxZse1F4"><img src="https://i.ytimg.com/vi/ToZVxZse1F4/hqdefault.jpg" width="380" alt="Opening picture of the film Six Books of Faith"></a><br><a href="https://youtu.be/ToZVxZse1F4">Six Books of Faith</a><br>one minute</td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/ZVXaxjxMwRY"><img src="https://i.ytimg.com/vi/ZVXaxjxMwRY/hqdefault.jpg" width="380" alt="Opening picture of the film The Candi Press Collection"></a><br><a href="https://youtu.be/ZVXaxjxMwRY">The Candi Press Collection</a><br>thirty seconds</td>
+<td align="center" width="50%"><a href="https://youtu.be/Zuqrva1cOm8"><img src="https://i.ytimg.com/vi/Zuqrva1cOm8/hqdefault.jpg" width="380" alt="Opening picture of the film The War at Troy, the first film"></a><br><a href="https://youtu.be/Zuqrva1cOm8">The War at Troy, the first film</a><br>covers and pages at full size</td>
+</tr>
+</table>
+
+The first line of each poem, translated on the screen word by word:
+
+- [The Iliad, line 1 read from the root](https://youtu.be/zTxpZ-t7L-E)
+- [The Odyssey, line 1 read from the root](https://youtu.be/AFbusBKwm-Y)
+- [The Aeneid, line 1 read from the root](https://youtu.be/lWz3WkV089o)
+
+The films in Portuguese are on the [Portuguese page](CATALOGO_PT.md#filmes).
 
 ## Courses
 
